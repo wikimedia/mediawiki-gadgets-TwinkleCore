@@ -21,6 +21,7 @@
 		"blocking": "Benotzer gëtt gespaart...",
 		"not-blocked": "De Benotzer ass net gespaart.",
 		"unblocking": "Benotzer gëtt entspaart...",
+		"notify-fail-blocked": "De Benotzer ass onbegrenzt gespaart, d'Notifikatioun gëtt ofgebrach",
 		"note": "Notiz",
 		"error": "Feeler",
 		"link-rollback": "zerécksetzen",
